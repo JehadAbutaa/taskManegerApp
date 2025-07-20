@@ -1,0 +1,78 @@
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background: linear-gradient(to bottom, #1e3a8a, #2563eb);
+  color: white;
+  padding: 20px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.add-button-container {
+  margin-bottom: 20px;
+}
+
+.add-button {
+  width: 100%;
+  padding: 10px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #2563eb;
+}
+
+.project-list {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+}
+
+.project-item {
+  background-color: #3b82f6;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s ease;
+  color: white;
+}
+
+.project-item:hover {
+  background-color: #2563eb;
+}
+
+.project-item button {
+  background-color: white;
+  color: #2563eb;
+  font-weight: 600;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.project-item button:hover {
+  background-color: #dbeafe;
+}
+.project-item > div {
+  display: flex;
+  gap: 8px;
+}

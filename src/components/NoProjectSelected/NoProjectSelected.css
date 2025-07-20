@@ -1,0 +1,45 @@
+.no-project-container {
+  margin-top: 6rem;
+  text-align: center;
+  width: 66%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.no-project-image {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.no-project-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #78716c; /* similar to Tailwind's stone-500 */
+  margin: 1rem 0;
+}
+
+.no-project-text {
+  color: #a8a29e; /* similar to Tailwind's stone-400 */
+  margin-bottom: 1rem;
+}
+
+.no-project-button-wrapper {
+  margin-top: 2rem;
+}
+
+.no-project-button {
+  padding: 10px 16px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.no-project-button:hover {
+  background-color: #1d4ed8;
+}
